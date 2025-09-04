@@ -1,0 +1,52 @@
+{
+  "polyfillFiles": [
+    "static/chunks/polyfills-42372ed130431b0a.js"
+  ],
+  "devFiles": [],
+  "ampDevFiles": [],
+  "lowPriorityFiles": [
+    "static/KnUGC4YK7QSf7KGWe3i1y/_buildManifest.js",
+    "static/KnUGC4YK7QSf7KGWe3i1y/_ssgManifest.js"
+  ],
+  "rootMainFiles": [],
+  "rootMainFilesTree": {},
+  "pages": {
+    "/": [
+      "static/chunks/webpack-8cac0b4b405cede1.js",
+      "static/chunks/framework-2f335d22a7318891.js",
+      "static/chunks/main-bb5681db3f71c7a6.js",
+      "static/chunks/40-84bcbb70476a0ef0.js",
+      "static/chunks/92-fa662067b93e1294.js",
+      "static/chunks/pages/index-ff4c739c9643077b.js"
+    ],
+    "/_app": [
+      "static/chunks/webpack-8cac0b4b405cede1.js",
+      "static/chunks/framework-2f335d22a7318891.js",
+      "static/chunks/main-bb5681db3f71c7a6.js",
+      "static/css/292ce95762f34431.css",
+      "static/chunks/pages/_app-cc6198effeb49d92.js"
+    ],
+    "/_error": [
+      "static/chunks/webpack-8cac0b4b405cede1.js",
+      "static/chunks/framework-2f335d22a7318891.js",
+      "static/chunks/main-bb5681db3f71c7a6.js",
+      "static/chunks/pages/_error-41608b100cc61246.js"
+    ],
+    "/booking": [
+      "static/chunks/webpack-8cac0b4b405cede1.js",
+      "static/chunks/framework-2f335d22a7318891.js",
+      "static/chunks/main-bb5681db3f71c7a6.js",
+      "static/chunks/40-84bcbb70476a0ef0.js",
+      "static/chunks/pages/booking-4fc5a6226d9df125.js"
+    ],
+    "/property/[id]": [
+      "static/chunks/webpack-8cac0b4b405cede1.js",
+      "static/chunks/framework-2f335d22a7318891.js",
+      "static/chunks/main-bb5681db3f71c7a6.js",
+      "static/chunks/40-84bcbb70476a0ef0.js",
+      "static/chunks/92-fa662067b93e1294.js",
+      "static/chunks/pages/property/[id]-7a0d533b39ce04ba.js"
+    ]
+  },
+  "ampFirstPages": []
+}
